@@ -1,0 +1,18 @@
+{
+  "id": 33390799,
+  "category": {
+    "id": 1,
+    "name": "dog"
+  },
+  "name": "Rock",
+  "photoUrls": [
+    "string"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "vacinned"
+    }
+  ],
+  "status": "available"
+}
